@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-07T01:48:09 IST" name="Surefire suite" finished-at="2025-09-07T01:48:17 IST" duration-ms="8040">
+    <groups>
+    </groups>
+    <test started-at="2025-09-07T01:48:09 IST" name="Surefire test" finished-at="2025-09-07T01:48:17 IST" duration-ms="8040">
+      <class name="TestPackage.LoginLogoutTestNG">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestPackage.LoginLogoutTestNG@3aefe5e5]" started-at="2025-09-07T01:48:09 IST" name="setUp" finished-at="2025-09-07T01:48:16 IST" duration-ms="6245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogin()[pri:1, instance:TestPackage.LoginLogoutTestNG@3aefe5e5]" started-at="2025-09-07T01:48:16 IST" name="testLogin" finished-at="2025-09-07T01:48:17 IST" duration-ms="910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method signature="testLogout()[pri:2, instance:TestPackage.LoginLogoutTestNG@3aefe5e5]" started-at="2025-09-07T01:48:17 IST" name="testLogout" finished-at="2025-09-07T01:48:17 IST" duration-ms="760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestPackage.LoginLogoutTestNG@3aefe5e5]" started-at="2025-09-07T01:48:17 IST" name="tearDown" finished-at="2025-09-07T01:48:17 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestPackage.LoginLogoutTestNG -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
